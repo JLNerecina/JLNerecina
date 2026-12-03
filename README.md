@@ -7,12 +7,12 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=38&pause=1000&color=0066CC&center=true&vCenter=true&width=800&lines=Designer+%7C+Web+Developer;Database+Specialist;Full-Stack+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=38&pause=1000&color=0066CC&center=true&vCenter=true&width=800&lines=Designer+%7C+Web+Developer;Database+Specialist;Full-Stack+Enthusiast;AI+Training+Data+%26+Annotation" alt="Typing SVG" />
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 <br/>
-      <div align="center">
+      <div align="center">
   <table border="0" width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; background-color: #0a0a0a; border-radius: 10px; border: 1px solid #0066cc;">
     <tr>
       <td width="45%" valign="middle" style="line-height: 0; padding: 0;">
@@ -25,11 +25,16 @@
         <p align="center" style="padding: 0 15px; line-height: 1.65; font-size: 1.12em; margin-bottom: 22px;">
           I am a <b>Designer</b>, <b>Web Developer</b>, <b>Software Engineer</b> and <b>Database Specialist</b> focused on delivering high-quality, user-centered solutions. I turn complex ideas into responsive websites and robust applications.
         </p>
+        <p align="center" style="padding: 0 15px; line-height: 1.65; font-size: 1.05em; margin-bottom: 22px;">
+          I also work in <b>AI training data</b> and <b>image & audio annotation</b>, and I'm currently an <b>Information Systems Security Intern at the Social Security System (SSS)</b>.
+        </p>
         <div style="margin: 22px 0;">
           <a href="#"><img src="https://img.shields.io/badge/UI%2FUX-0066cc?style=for-the-badge&logo=figma&logoColor=white" height="34"/></a>
           <a href="#"><img src="https://img.shields.io/badge/Web_Dev-0A0A0A?style=for-the-badge&logo=javascript&logoColor=0066cc" height="34"/></a>
           <a href="#"><img src="https://img.shields.io/badge/Database-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=0066cc" height="34"/></a>
           <a href="#"><img src="https://img.shields.io/badge/Backend-0066cc?style=for-the-badge&logo=java&logoColor=white" height="34"/></a>
+          <a href="#"><img src="https://img.shields.io/badge/AI_Data_Annotation-0A0A0A?style=for-the-badge&logo=python&logoColor=0066cc" height="34"/></a>
+          <a href="#"><img src="https://img.shields.io/badge/InfoSec-0066cc?style=for-the-badge&logo=kalilinux&logoColor=white" height="34"/></a>
         </div>
         <div style="margin-top: 18px;">
           <a href="mailto:johnliannerecina@gmail.com">
@@ -95,7 +100,7 @@
 ## 💡 Tech Stack & Expertise
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,php,laravel,java,mysql,supabase,firebase,r,vscode,git,github,bash,linux,kali,figma,ps,canva&theme=dark&perline=8" alt="Skills Icons"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,php,laravel,java,py,mysql,supabase,firebase,r,powerbi,vscode,git,github,bash,linux,kali,figma,ps,canva&theme=dark&perline=8" alt="Skills Icons"/>
 </div>
 
 <br/>
@@ -107,11 +112,12 @@
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Frontend Development** | ![HTML5](https://img.shields.io/badge/HTML5-005C97?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-005C97?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) |
-| **Backend & Software Eng.**| ![PHP](https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) `OOP` `Design Patterns` `Data Structures` `Algorithms` |
+| **Backend & Software Eng.**| ![PHP](https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `OOP` `Design Patterns` `Data Structures` `Algorithms` |
 | **AI Orchestration** | ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge) `Antigravity` `Google Stitch` |
+| **Data Annotation & Computer Vision** | ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge) ![CVAT](https://img.shields.io/badge/CVAT-FF6633?style=for-the-badge) ![SAM](https://img.shields.io/badge/SAM-005C97?style=for-the-badge) ![SAM 2](https://img.shields.io/badge/SAM_2-005C97?style=for-the-badge) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `Audio Annotation` `Word Alignment` `Speech Data QA` |
 | **BaaS, Databases & Local** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-005C97?style=for-the-badge&logo=mysql&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white) `Laragon` `HeidiSQL` |
 | **Cybersecurity & OS** | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![VirtualBox](https://img.shields.io/badge/Oracle_VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white) `Metasploitable` |
-| **Data Science & Analytics**| ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white) `tidyverse` `ggplot2` `Statistical Analysis` |
+| **Data Science & Analytics**| ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Pentaho](https://img.shields.io/badge/Pentaho-005C97?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) `tidyverse` `ggplot2` `Statistical Analysis` |
 | **Design, UI/UX & PM** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) `Project Libre` |
 
 </div>
@@ -141,7 +147,7 @@
   <tr>
     <td width="50%">
       <b>📊 Data Intelligence</b><br/>
-      Statistical analysis in R (tidyverse, ggplot2). Extracting actionable insights from raw data, visualized for stakeholders.
+      Statistical analysis in R (tidyverse, ggplot2), plus Python, Power BI, and Pentaho. Extracting actionable insights from raw data, visualized for stakeholders.
     </td>
     <td width="50%">
       <b>🚀 Rapid Prototyping</b><br/>
@@ -156,6 +162,16 @@
     <td width="50%">
       <b>🎬 Storytelling & Communication</b><br/>
       Design thinking meets technical execution. Creating compelling narratives through code, visuals, and documentation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🏷️ Data Annotation & AI Training Data</b><br/>
+      Image annotation with Roboflow and CVAT, with SAM and SAM 2 for assisted labeling. Audio and speech annotation, word alignment, and quality evaluation held to strict accuracy benchmarks.
+    </td>
+    <td width="50%">
+      <b>👁️ Computer Vision & ML</b><br/>
+      Preparing and labeling training data for a computer vision model in Python and Google Colab. Detail-focused QA on every dataset before it reaches training.
     </td>
   </tr>
 </table>
@@ -266,6 +282,12 @@
 
 <div align="center">
 
+### 🔬 Thesis in Progress
+
+**Computer Vision Machine Learning Model** — New Era University
+
+Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM** and **SAM 2** are used to speed up object labeling when preparing training data.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
@@ -275,7 +297,57 @@
 </div>
 
 <details>
-<summary><b><img src="https://img.shields.io/badge/Quality_Checker-005C97?style=flat-square&logo=checkmarx&logoColor=white" /> Consumer RepubliQ Inc.</b> <i>(Dec 2025 – Present)</i></summary>
+<summary><b><img src="https://img.shields.io/badge/Information_Systems_Security_Intern-005C97?style=flat-square&logo=kalilinux&logoColor=white" /> Social Security System (SSS)</b> <i>(2026 – Present)</i></summary>
+
+<br/>
+
+> [!NOTE]
+> **Core Focus:** Information Systems Security.
+
+* 🛡️ **Security Operations:** Supporting information systems security work at the Social Security System.
+* 🔐 **Security Foundation:** Applying hands-on knowledge of Burp Suite, Kali Linux, and secure development practices.
+
+</details>
+
+<details>
+<summary><b><img src="https://img.shields.io/badge/Speech_Data_Quality_Specialist-005C97?style=flat-square&logo=audio-technica&logoColor=white" /> Argos Multilingual</b> <i>(Oct 2026 – Present · Freelance, Remote)</i></summary>
+
+<br/>
+
+> [!NOTE]
+> **Core Focus:** Speech data quality and TTS model evaluation.
+
+* 🗣️ **TTS Evaluation:** Contributed to the evaluation and optimization of synthetic voice outputs for Text-to-Speech (TTS) models.
+* 📊 **Dataset Analysis:** Analyzed audio datasets for naturalness, delivery accuracy, and correct rendering of complex interjections.
+* ✅ **Quality Benchmarks:** Maintained an 80%+ pass rate in high-stakes linguistic data evaluation.
+* 🎧 **Auditory Review:** Identified and flagged issues such as audio cut-offs, missing words, and unnatural silence.
+
+</details>
+
+<details>
+<summary><b><img src="https://img.shields.io/badge/AI_Training_Data_Specialist-005C97?style=flat-square&logo=googlegemini&logoColor=white" /> Argos Multilingual</b> <i>(Oct 2026 – Present · Freelance, Remote)</i></summary>
+
+<br/>
+
+* 🤖 **Ground-Truth Annotation:** Provided high-quality data annotations used to develop machine learning speech captioning models.
+* 🎯 **Audio-to-Text Alignment:** Evaluated and validated alignment for audiobook clips, ensuring emotive markers such as [whispering] or [shouting] were accurately captured.
+* 📏 **Accuracy Threshold:** Maintained 70%+ accuracy with strict adherence to project guidelines.
+
+</details>
+
+<details>
+<summary><b><img src="https://img.shields.io/badge/Word_Alignment_Specialist-005C97?style=flat-square&logo=audio-technica&logoColor=white" /> Argos Multilingual</b> <i>(Sep 2026 – Oct 2026 · Freelance, Remote)</i></summary>
+
+<br/>
+
+* ⏱️ **Millisecond Precision:** Adjusted word-level timestamps using specialized annotation tools.
+* ✍️ **Transcript Correction:** Reviewed and corrected automated transcripts against source audio; split merged words and combined incorrectly separated segments.
+* 🏷️ **Vocal Event Tagging:** Identified and tagged laughter, sighs, breaths, and pauses per annotation guidelines.
+
+</details>
+
+<details>
+<summary><b><img src="https://img.shields.io/badge/Quality_Checker-005C97?style=flat-square&logo=checkmarx&logoColor=white" /> Consumer RepubliQ Inc.</b> <i>(Dec 2025 – 2026)</i></summary>
 
 <br/>
 
@@ -289,7 +361,7 @@
 </details>
 
 <details>
-<summary><b><img src="https://img.shields.io/badge/Phone_Interviewer-005C97?style=flat-square&logo=googlemeet&logoColor=white" /> Consumer RepubliQ Inc.</b> <i>(Feb 2025 – Present)</i></summary>
+<summary><b><img src="https://img.shields.io/badge/Phone_Interviewer-005C97?style=flat-square&logo=googlemeet&logoColor=white" /> Consumer RepubliQ Inc.</b> <i>(Feb 2025 – Apr 2026)</i></summary>
 
 <br/>
 
@@ -329,6 +401,8 @@
 > [!TIP]
 > ### 🎓 Distinguished Achievement
 > **DOST Scholar (Batch 2023)** > *Recognized by the Department of Science and Technology for academic excellence in the field of science and engineering.*
+>
+> **Dean's Lister** (1st Sem AY 2025–2026, 2nd Sem AY 2024–2025) · **President's Lister** (1st Sem AY 2024–2025)
 
 </div>
 
