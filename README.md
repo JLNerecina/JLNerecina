@@ -1,66 +1,88 @@
+<!-- ============================== HEADER ============================== -->
 <div align="center">
-  <img src="https://github.com/JLNerecina/JLNerecina/blob/main/Nerecina_Profile.gif"
-       width="100%"
-       style="display: block; border-radius: 10px; border: 1px solid #0066cc; box-shadow: 0 0 20px rgba(0, 102, 204, 0.3);"
-       alt="John Lian R. Nerecina - Custom Animated Profile Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066cc,100:00b4ff&height=230&section=header&text=John%20Lian%20Nerecina&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Training%20Data%20%7C%20Information%20Security&descSize=18&descAlignY=60" width="100%" alt="John Lian Nerecina header" />
 </div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/JLNerecina/JLNerecina/main/Nerecina_Profile.gif" width="100%" alt="John Lian R. Nerecina - Custom Animated Profile Banner">
+</div>
+
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=38&pause=1000&color=0066CC&center=true&vCenter=true&width=800&lines=Designer+%7C+Web+Developer;Database+Specialist;Full-Stack+Enthusiast;AI+Training+Data+%26+Annotation" alt="Typing SVG" />
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
-<br/>
-      <div align="center">
-  <table border="0" width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; background-color: #0a0a0a; border-radius: 10px; border: 1px solid #0066cc;">
-    <tr>
-      <td width="45%" valign="middle" style="line-height: 0; padding: 0;">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Wikimania2023_Animated_Sticker_Laptop_01.gif"
-             width="100%"
-             style="display: block; border-radius: 10px 0 0 10px; width: 100%; height: 380px; object-fit: cover;"
-             alt="Work Computer Animation">
-      </td>
-      <td width="55%" align="center" valign="middle" style="padding: 25px 25px;">
-        <p align="center" style="padding: 0 15px; line-height: 1.65; font-size: 1.12em; margin-bottom: 22px;">
-          I am a <b>Designer</b>, <b>Web Developer</b>, <b>Software Engineer</b> and <b>Database Specialist</b> focused on delivering high-quality, user-centered solutions. I turn complex ideas into responsive websites and robust applications.
-        </p>
-        <p align="center" style="padding: 0 15px; line-height: 1.65; font-size: 1.05em; margin-bottom: 22px;">
-          I also work in <b>AI training data</b> and <b>image & audio annotation</b>, and I'm currently an <b>Information Systems Security Intern at the Social Security System (SSS)</b>.
-        </p>
-        <div style="margin: 22px 0;">
-          <a href="#"><img src="https://img.shields.io/badge/UI%2FUX-0066cc?style=for-the-badge&logo=figma&logoColor=white" height="34"/></a>
-          <a href="#"><img src="https://img.shields.io/badge/Web_Dev-0A0A0A?style=for-the-badge&logo=javascript&logoColor=0066cc" height="34"/></a>
-          <a href="#"><img src="https://img.shields.io/badge/Database-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=0066cc" height="34"/></a>
-          <a href="#"><img src="https://img.shields.io/badge/Backend-0066cc?style=for-the-badge&logo=java&logoColor=white" height="34"/></a>
-          <a href="#"><img src="https://img.shields.io/badge/AI_Data_Annotation-0A0A0A?style=for-the-badge&logo=python&logoColor=0066cc" height="34"/></a>
-          <a href="#"><img src="https://img.shields.io/badge/InfoSec-0066cc?style=for-the-badge&logo=kalilinux&logoColor=white" height="34"/></a>
-        </div>
-        <div style="margin-top: 18px;">
-          <a href="mailto:johnliannerecina@gmail.com">
-            <img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=0066cc" height="34" />
-          </a>
-          <a href="https://www.linkedin.com/in/john-lian-nerecina-042744286/">
-            <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="34" />
-          </a>
-          <a href="https://cjayaniceren.github.io/TestAResume/">
-            <img src="https://img.shields.io/badge/Web%20Resume-0066cc?style=for-the-badge&logo=google-chrome&logoColor=white" height="34" />
-          </a>
-        </div>
-      </td>
-    </tr>
-  </table>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=34&pause=1000&color=0066CC&center=true&vCenter=true&width=800&lines=Designer+%7C+Web+Developer;Database+Specialist;Full-Stack+Enthusiast;AI+Training+Data+%26+Annotation" alt="Typing SVG" />
 </div>
+
 <br/>
+
+<div align="center">
+  <a href="#stack"><img src="https://img.shields.io/badge/Tech_Stack-0066cc?style=flat-square" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/Projects-0066cc?style=flat-square" /></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/Experience-0066cc?style=flat-square" /></a>
+  <a href="#education"><img src="https://img.shields.io/badge/Education-0066cc?style=flat-square" /></a>
+  <a href="#certs"><img src="https://img.shields.io/badge/Certifications-0066cc?style=flat-square" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/Contact-0066cc?style=flat-square" /></a>
+</div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-## 📊 GitHub Analytics
+<!-- ============================== INTRO ============================== -->
+<div align="center">
+<table>
+  <tr>
+    <td width="42%" valign="middle" align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Wikimania2023_Animated_Sticker_Laptop_01.gif" width="100%" alt="Work Computer Animation">
+    </td>
+    <td width="58%" valign="middle" align="center">
+      <p align="center">
+        I am a <b>Designer</b>, <b>Web Developer</b>, <b>Software Engineer</b> and <b>Database Specialist</b> focused on delivering high-quality, user-centered solutions. I turn complex ideas into responsive websites and robust applications.
+      </p>
+      <p align="center">
+        I also work in <b>AI training data</b> and <b>image & audio annotation</b>, and I'm currently an <b>Information Systems Security Intern at the Social Security System (SSS)</b>.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/UI%2FUX-0066cc?style=for-the-badge&logo=figma&logoColor=white" />
+        <img src="https://img.shields.io/badge/Web_Dev-0A0A0A?style=for-the-badge&logo=javascript&logoColor=0066cc" />
+        <img src="https://img.shields.io/badge/Database-0A0A0A?style=for-the-badge&logo=postgresql&logoColor=0066cc" />
+        <img src="https://img.shields.io/badge/Backend-0066cc?style=for-the-badge&logo=java&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI_Data_Annotation-0A0A0A?style=for-the-badge&logo=python&logoColor=0066cc" />
+        <img src="https://img.shields.io/badge/InfoSec-0066cc?style=for-the-badge&logo=kalilinux&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="mailto:johnliannerecina@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=0066cc" /></a>
+        <a href="https://www.linkedin.com/in/john-lian-nerecina-042744286/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+        <a href="https://cjayaniceren.github.io/TestAResume/"><img src="https://img.shields.io/badge/Web%20Resume-0066cc?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+<!-- ============================== AT A GLANCE ============================== -->
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%"><b>🔐 Now</b><br/>Information Systems Security Intern<br/><sub>Social Security System (SSS)</sub></td>
+    <td align="center" width="25%"><b>🏷️ Freelance</b><br/>Speech Data Quality &<br/>AI Training Data Specialist<br/><sub>Argos Multilingual</sub></td>
+    <td align="center" width="25%"><b>🔬 Thesis</b><br/>Computer Vision ML Model<br/><sub>Roboflow · CVAT · SAM / SAM 2</sub></td>
+    <td align="center" width="25%"><b>🎓 Studying</b><br/>B.S. Computer Science<br/><sub>New Era University · DOST Scholar</sub></td>
+  </tr>
+</table>
+</div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=005bbb&height=120&section=header&text=Coding%20Activity&fontSize=50&animation=fadeIn&fontAlignY=35" width="100%" />
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+</p>
+
+<!-- ============================== ANALYTICS ============================== -->
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:005bbb,100:00b4ff&height=120&section=header&text=Coding%20Activity&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
 
 <div align="center">
@@ -83,8 +105,8 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JLNerecina&bg_color=0a0a0a&color=005bbb&line=005bbb&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
-<p align="center" style="color: #8b949e; font-size: 14px; margin: 12px 0 0 0;">
-      Recent activity spike in design patterns & web projects – ~124 contributions in the last year
+<p align="center">
+  <sub>Recent activity spike in design patterns & web projects – ~124 contributions in the last year</sub>
 </p>
 
 <picture>
@@ -97,32 +119,34 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-## 💡 Tech Stack & Expertise
+<!-- ============================== TECH STACK ============================== -->
+<a id="stack"></a>
+<h2 align="center">💡 Tech Stack & Expertise</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,php,laravel,java,py,mysql,supabase,firebase,r,powerbi,vscode,git,github,bash,linux,kali,figma,ps,canva&theme=dark&perline=8" alt="Skills Icons"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,php,laravel,java,py,mysql,supabase,firebase,r,powerbi,vscode,git,github,bash,linux,kali,figma,ps,canva&theme=dark&perline=9" alt="Skills Icons"/>
 </div>
 
 <br/>
 
-### 🌌 Proficiency Overview
+<h3 align="center">🌌 Proficiency Overview</h3>
 
 <div align="center">
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Frontend Development** | ![HTML5](https://img.shields.io/badge/HTML5-005C97?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-005C97?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) |
-| **Backend & Software Eng.**| ![PHP](https://img.shields.io/badge/PHP-4F5D95?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `OOP` `Design Patterns` `Data Structures` `Algorithms` |
-| **AI Orchestration** | ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge) `Antigravity` `Google Stitch` |
-| **Data Annotation & Computer Vision** | ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge) ![CVAT](https://img.shields.io/badge/CVAT-FF6633?style=for-the-badge) ![SAM](https://img.shields.io/badge/SAM-005C97?style=for-the-badge) ![SAM 2](https://img.shields.io/badge/SAM_2-005C97?style=for-the-badge) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `Audio Annotation` `Word Alignment` `Speech Data QA` |
-| **BaaS, Databases & Local** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-005C97?style=for-the-badge&logo=mysql&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white) `Laragon` `HeidiSQL` |
-| **Cybersecurity & OS** | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![VirtualBox](https://img.shields.io/badge/Oracle_VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white) `Metasploitable` |
-| **Data Science & Analytics**| ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Pentaho](https://img.shields.io/badge/Pentaho-005C97?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) `tidyverse` `ggplot2` `Statistical Analysis` |
-| **Design, UI/UX & PM** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) `Project Libre` |
+| **🖥️ Frontend Development** | ![HTML5](https://img.shields.io/badge/HTML5-005C97?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-005C97?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white) |
+| **⚙️ Backend & Software Eng.**| ![PHP](https://img.shields.io/badge/PHP-4F5D95?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) `OOP` `Design Patterns` `Data Structures` `Algorithms` |
+| **🤖 AI Orchestration** | ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square) `Antigravity` `Google Stitch` |
+| **🏷️ Data Annotation & Computer Vision** | ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat-square) ![CVAT](https://img.shields.io/badge/CVAT-FF6633?style=flat-square) ![SAM](https://img.shields.io/badge/SAM-005C97?style=flat-square) ![SAM 2](https://img.shields.io/badge/SAM_2-005C97?style=flat-square) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) `Audio Annotation` `Word Alignment` `Speech Data QA` |
+| **🗄️ BaaS, Databases & Local** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-005C97?style=flat-square&logo=mysql&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white) `Laragon` `HeidiSQL` |
+| **🔐 Cybersecurity & OS** | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![VirtualBox](https://img.shields.io/badge/Oracle_VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white) ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=white) `Metasploitable` |
+| **📊 Data Science & Analytics**| ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=flat-square&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Pentaho](https://img.shields.io/badge/Pentaho-005C97?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) `tidyverse` `ggplot2` `Statistical Analysis` |
+| **🎨 Design, UI/UX & PM** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) `Project Libre` |
 
 </div>
 
-### 🛠️ Strategic Skillset
+<h3 align="center">🛠️ Strategic Skillset</h3>
 
 > [!NOTE]
 > **Clean Architecture Advocate:** Specializing in Design Patterns—**Factory**, **Singleton**, **Observer**, **Facade**—to craft scalable, maintainable systems. From frontend polish to backend resilience.
@@ -131,7 +155,7 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-#### ⚡ Core Competencies
+<h4 align="center">⚡ Core Competencies</h4>
 
 <table>
   <tr>
@@ -180,32 +204,32 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-#### 🧠 Why This Matters
+<h4 align="center">🧠 Why This Matters</h4>
 
 <table>
   <tr>
     <td width="50%">
-      <b style="color: #0066CC;">🎨 Design Patterns</b><br/>
+      <b>🎨 Design Patterns</b><br/>
       Scalable, maintainable code that doesn't bite you 6 months later
     </td>
     <td width="50%">
-      <b style="color: #0066CC;">🔗 Full-Stack Fluency</b><br/>
+      <b>🔗 Full-Stack Fluency</b><br/>
       Understanding how frontend decisions ripple through your backend
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <b style="color: #0066CC;">🔐 Security Awareness</b><br/>
+      <b>🔐 Security Awareness</b><br/>
       Because "it works on my machine" doesn't mean it's secure
     </td>
     <td width="50%">
-      <b style="color: #0066CC;">📊 Data-Driven</b><br/>
+      <b>📊 Data-Driven</b><br/>
       Making decisions based on evidence, not intuition
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <b style="color: #0066CC;">⚡ Speed & Quality</b><br/>
+    <td colspan="2" align="center">
+      <b>⚡ Speed & Quality</b><br/>
       Not choosing between shipping fast and shipping well
     </td>
   </tr>
@@ -215,88 +239,74 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-<div align="center">
-  <h2>🚀 Featured Projects</h2>
-  <p style="color: #8b949e; max-width: 700px; line-height: 1.6;">
-    Selected works that showcase full-stack development, clean UI/UX, and practical problem-solving for real-world university needs.
-  </p>
-</div>
+<!-- ============================== PROJECTS ============================== -->
+<a id="projects"></a>
+<h2 align="center">🚀 Featured Projects</h2>
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin: 40px 0;">
-  
-  <!-- Project 1 -->
-  <div style="width: 100%; max-width: 460px; background: #0f0f0f; border: 1px solid #0066cc33; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 30px rgba(0, 102, 204, 0.12); transition: all 0.3s ease; position: relative;">
-    <div style="position: relative;">
-      <img src="https://github.com/JLNerecina/JLNerecina/blob/main/NEU%20Library%20Monitoring%20App%20(Student%20Dashboard).png" 
-           alt="NEU Library Visitor App" 
-           style="width: 100%; object-fit: cover; display: block;">
-    </div>
-    <div style="padding: 24px 20px;">
-      <h3 style="margin: 0; color: #0066cc; font-size: 1.5em;">NEU Library Visitor App</h3>
-      <p style="color: #a0a0a0; font-size: 0.95em; margin: 8px 0 16px 0; line-height: 1.5;">
-        Modern web application for managing library visitor logs, tracking entries/exits, generating reports, and improving campus library operations with real-time updates.
-      </p>
-      <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px;">
-        <a href="https://github.com/JLNerecina/NEU-Library-Visitor-App" target="_blank" 
-           style="background: #0066cc; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s;">
-           View on GitHub →    
-        </a>
-        <a href="https://remix-neu-library-visitor-app-230692279419.us-west1.run.app/" target="_blank" 
-           style="background: transparent; color: #0066cc; border: 2px solid #0066cc; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s;">
-           Try Live Demo →     
-        </a>
-      </div>
-    </div>
-  </div>
-  
-  <!-- Project 2 -->
-  <div style="width: 100%; max-width: 460px; background: #0f0f0f; border: 1px solid #0066cc33; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 30px rgba(0, 102, 204, 0.12); transition: all 0.3s ease; position: relative;">
-    <div style="position: relative;">
-      <img src="https://github.com/JLNerecina/JLNerecina/blob/main/MOA%20(Student%20Dashboard).png" 
-           alt="NEU MOA Monitoring System" 
-           style="width: 100%; object-fit: cover; display: block;">
-    </div>
-    <div style="padding: 24px 20px;">
-      <h3 style="margin: 0; color: #0066cc; font-size: 1.5em;">NEU MOA Monitoring System</h3>
-      <p style="color: #a0a0a0; font-size: 0.95em; margin: 8px 0 16px 0; line-height: 1.5;">
-        Comprehensive monitoring dashboard for tracking Memorandum of Agreement (MOA) status, deadlines, partners, and compliance — built to streamline university partnership management.
-      </p>
-      <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px;">
-        <a href="https://github.com/JLNerecina/NEU-MOA-Monitoring-System" target="_blank" 
-           style="background: #0066cc; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s;">
-           View on GitHub →   
-        </a>
-        <a href="https://neu-moa-monitoring-system-230692279419.us-west1.run.app/" target="_blank" 
-           style="background: transparent; color: #0066cc; border: 2px solid #0066cc; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold; transition: all 0.2s;">
-           Try Live Demo →   
-        </a>
-      </div>
-    </div>
-  </div>
-
-</div>
-
-<p align="center" style="margin: 50px 0; color: #0066cc; font-style: italic;">
-  More projects coming soon — always building something useful ✨
+<p align="center">
+  <sub>Selected works that showcase full-stack development, clean UI/UX, and practical problem-solving for real-world university needs.</sub>
 </p>
+
+<table align="center">
+  <tr>
+    <!-- Project 1 -->
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/JLNerecina/JLNerecina/main/NEU%20Library%20Monitoring%20App%20%28Student%20Dashboard%29.png" width="100%" alt="NEU Library Visitor App"><br/>
+      <h3>NEU Library Visitor App</h3>
+      <p>Modern web application for managing library visitor logs, tracking entries/exits, generating reports, and improving campus library operations with real-time updates.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/JLNerecina/NEU-Library-Visitor-App"><img src="https://img.shields.io/badge/View_on_GitHub-0066cc?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://remix-neu-library-visitor-app-230692279419.us-west1.run.app/"><img src="https://img.shields.io/badge/Try_Live_Demo-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=0066cc" /></a>
+      </p>
+    </td>
+    <!-- Project 2 -->
+    <td width="50%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/JLNerecina/JLNerecina/main/MOA%20%28Student%20Dashboard%29.png" width="100%" alt="NEU MOA Monitoring System"><br/>
+      <h3>NEU MOA Monitoring System</h3>
+      <p>Comprehensive monitoring dashboard for tracking Memorandum of Agreement (MOA) status, deadlines, partners, and compliance — built to streamline university partnership management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/JLNerecina/NEU-MOA-Monitoring-System"><img src="https://img.shields.io/badge/View_on_GitHub-0066cc?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://neu-moa-monitoring-system-230692279419.us-west1.run.app/"><img src="https://img.shields.io/badge/Try_Live_Demo-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=0066cc" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>More projects coming soon — always building something useful ✨</i></p>
 
 <div align="center">
 
 ### 🔬 Thesis in Progress
 
-**Computer Vision Machine Learning Model** — New Era University
+| | |
+| :---: | :--- |
+| 👁️ | **Computer Vision Machine Learning Model** — New Era University |
+| 🏷️ | Image data is annotated and organized with **Roboflow** and **CVAT** |
+| ⚡ | **SAM** and **SAM 2** are used to speed up object labeling when preparing training data |
 
-Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM** and **SAM 2** are used to speed up object labeling when preparing training data.
+</div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
-## 💼 Professional Experience
+<!-- ============================== EXPERIENCE ============================== -->
+<a id="experience"></a>
+<h2 align="center">💼 Professional Experience</h2>
 
-</div>
-
-<details>
+<details open>
 <summary><b><img src="https://img.shields.io/badge/Information_Systems_Security_Intern-005C97?style=flat-square&logo=kalilinux&logoColor=white" /> Social Security System (SSS)</b> <i>(2026 – Present)</i></summary>
 
 <br/>
@@ -309,7 +319,7 @@ Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM*
 
 </details>
 
-<details>
+<details open>
 <summary><b><img src="https://img.shields.io/badge/Speech_Data_Quality_Specialist-005C97?style=flat-square&logo=audio-technica&logoColor=white" /> Argos Multilingual</b> <i>(Oct 2026 – Present · Freelance, Remote)</i></summary>
 
 <br/>
@@ -381,12 +391,16 @@ Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM*
 
 </details>
 
-<br/>
+<p align="center">
+  <sub>Click a role to expand or collapse its details.</sub>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
+<!-- ============================== EDUCATION ============================== -->
+<a id="education"></a>
 <div align="center">
 
 ## 📖 Academic Journey & Honors
@@ -396,6 +410,8 @@ Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM*
 | **B.S. Computer Science** | ![NEU](https://img.shields.io/badge/New_Era_University-005C97?style=flat-square) | 2023 – Present |
 | **STEM Strand** | ![LNHS](https://img.shields.io/badge/Lamao_National_High_School-005C97?style=flat-square) | 2021 – 2023 |
 
+</div>
+
 <br/>
 
 > [!TIP]
@@ -404,12 +420,12 @@ Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM*
 >
 > **Dean's Lister** (1st Sem AY 2025–2026, 2nd Sem AY 2024–2025) · **President's Lister** (1st Sem AY 2024–2025)
 
-</div>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
+<!-- ============================== CERTIFICATIONS ============================== -->
+<a id="certs"></a>
 <div align="center">
 
 ## 📜 Professional Certifications
@@ -429,6 +445,8 @@ Image data is annotated and organized with **Roboflow** and **CVAT**, and **SAM*
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
 </p>
 
+<!-- ============================== CONTACT ============================== -->
+<a id="connect"></a>
 <div align="center">
 
 ## 📫 Let's Connect 
@@ -448,4 +466,10 @@ Connect with me for collaborations or inquiries!
 
 <img src="https://img.shields.io/badge/Let's%20Collaborate!-005C97?style=for-the-badge&logo=github&logoColor=white" alt="Let's talk"/>
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066cc,100:00b4ff&height=140&section=footer" width="100%" alt="footer" />
 </div>
